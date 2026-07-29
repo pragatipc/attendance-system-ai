@@ -1,0 +1,11 @@
+venv
+venv311
+venv_new
+__pycache__
+build
+dist
+*.pyc
+*.spec
+database
+dataset
+exports
